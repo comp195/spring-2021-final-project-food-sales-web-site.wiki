@@ -1,1 +1,1 @@
-![](https://i.loli.net/2021/02/22/8ouQrViWOHNamkz.png https://i.loli.net/2021/02/22/Lm6SnKHpqjIdoeM.png)
+https://i.loli.net/2021/02/22/Lm6SnKHpqjIdoeM.png
