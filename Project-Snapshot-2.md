@@ -6,9 +6,13 @@ Finished:
 
 Plan to do:  
     - Start to build the database  
+
     - Implement mapper
+
     - Implement controller
+
     - Implement model
+
     - Finish building login page, shopping page 
 
 Concern:    
