@@ -1,5 +1,5 @@
 Complete:
-        - build database
+        - build database ebuy(t_category, t_product, t_order, t_user)
         - Finished UserMapper
         - Finished CategoryMapper
         - Finished ProductMapper
