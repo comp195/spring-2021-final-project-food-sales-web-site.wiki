@@ -1,8 +1,9 @@
 Complete:  
-    - Create the Home page for the website  
-    - Collecting the picture's material that we are going to use in the future    
-    - Build a Maven project 
-    - All the team member well set up the environment
+        - Create the Home page for the website    
+        - Collecting the picture's material that we are going to use in the future      
+        - Build a Maven project   
+        - All the team member well set up the environment  
+        (Updated at 2021/3/22):   
         - build database ebuy(t_category, t_product, t_order, t_user)  
         - Finished UserMapper  
         - Finished CategoryMapper  
